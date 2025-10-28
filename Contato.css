@@ -1,0 +1,152 @@
+header {
+    background-color: #bbbbbb;
+    padding: 20px 0;
+}
+
+.caixa {
+    width: 940px;
+    margin: 0 auto;
+    position: relative;
+
+
+
+}
+
+nav {
+    position: absolute;
+    top: 126px;
+    right: 0;
+
+}
+
+nav li {
+    display: inline;
+    margin: 0 0 0 15px;
+
+}
+
+nav a {
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: bolder;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+
+main {
+    width: 940px;
+    margin: 0 auto;
+}
+
+form {
+    margin: 40px 0;
+}
+
+form label,
+form legend {
+    display: block;
+    font-size: 20px;
+    margin: 0 0 10px 0;
+
+}
+
+.input-padrao {
+    display: block;
+    margin: 0 0 20px 0;
+    padding: 10px 25px;
+    width: 50%;
+}
+
+.Enviar {
+    width: 40%;
+    padding: 15px 0;
+    background-color: rgb(230, 176, 176);
+    color: black;
+    font-size: 18px;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transform: 1s;
+}
+
+.Enviar:hover {
+    background-color: rgb(181, 176, 230);
+    transform: rotate(10deg) scale(1.2);
+}
+
+table {
+    margin: 20px 0 40px;
+}
+
+thead {
+    background-color: #555555;
+    color: white;
+    font-weight: bolder;
+}
+
+td,
+th {
+    border: solid 1px black;
+    padding: 8px 15px;
+}
+
+nav a:hover {
+    color: #c78c19;
+    text-decoration: underline;
+
+}
+
+footer {
+    text-align: center;
+    background: url(./img/bg.jpg);
+    padding: 40px 0;
+}
+
+.Copyright {
+    color: #ffffff;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+@media screen and (max-width: 480px) {
+
+    .caixa {
+        width: auto;
+        padding: 0 0 0 10px;
+
+    }
+
+    main {
+        width: auto;
+        padding: 0 0 0 30px;
+
+    }
+
+
+        h1 {
+            text-align: center;
+        }
+
+        nav {
+            position: static;
+        }
+
+
+        .input-padrao {
+            width: 90%;
+            padding: 10px;
+        }
+
+
+        .Enviar {
+            width: 80%;
+            padding: 10px;
+            font-size: 10px;
+        }
+
+
+    
+
+}
